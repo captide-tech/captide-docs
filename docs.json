@@ -130,6 +130,7 @@
     "openapi": "https://rest-api.captide.co/openapi.json",
     "playground": {
       "display": "interactive"
-    }
+    },
+    "optional": "static"
   }
 }
